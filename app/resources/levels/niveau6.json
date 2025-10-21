@@ -1,0 +1,71 @@
+{
+    "width": 8,
+    "height": 8,
+    "unused_cells": [
+        {"x": 0, "y": 6},
+        {"x": 0, "y": 7},
+        {"x": 4, "y": 7},
+        {"x": 7, "y": 0}
+    ],
+    "pieces": [ 
+        {
+            "id": 0,
+            "initial_coordinates": [
+                {"x": 0, "y": 0},
+                {"x": 0, "y": 1},
+                {"x": 0, "y": 2},
+                {"x": 1, "y": 2}
+            ],
+            "final_coordinates": [
+                {"x": 0, "y": 0},
+                {"x": 0, "y": 1},
+                {"x": 0, "y": 2},
+                {"x": 1, "y": 2}
+            ],
+            "operators": {
+                "deplacement": [
+                    {"sens": "EST", "case":{"x": 0, "y": 0}}
+                ],
+                "rotation": null,
+                "symetrie": {"sens": "HORIZONTALE", "case":{"x": 0, "y": 1}}
+            },
+            "color": "blue"
+        },
+        {
+            "id": 1,
+            "initial_coordinates": [
+                {"x": 4, "y": 3},
+                {"x": 4, "y": 4}
+            ],
+            "final_coordinates": [
+                {"x": 5, "y": 2},
+                {"x": 4, "y": 2}
+            ],
+            "operators": {
+                "deplacement": [{"sens": "SUD", "case":{"x": 4, "y": 4}}],
+                "rotation": {"sens": "HORAIRE", "case":{"x": 4, "y": 3}},
+                "symetrie": null
+            },
+            "color": "violet"
+        }
+    
+    ],
+    "pieces_finales": [
+    {
+        "source_index": 0,
+        "coordinates": [
+            {"x": 1, "y": 0},
+            {"x": 1, "y": 1},
+            {"x": 1, "y": 2},
+            {"x": 2, "y": 2}
+        ]
+    },
+    {
+        "source_index": 1,
+        "coordinates": [
+            {"x": 4, "y": 4},
+            {"x": 5, "y": 4}
+        ]
+    }
+]
+}
